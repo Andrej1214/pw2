@@ -1,0 +1,13 @@
+package org.pavlov.learn.component;
+
+import com.microsoft.playwright.Page;
+
+public final class Header extends BaseComponent{
+
+    public Header(Page page) {
+        super(page);
+    }
+    public void clickOnHamburgerIcon(){
+        page.click("#react-burger-menu-btn");
+    }
+}
